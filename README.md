@@ -1,67 +1,166 @@
-<!-- Banner -->
-![header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1e1e2e,100:1b998b&fontColor=ffffff&text=Nikunj%20Miglani&fontAlignY=40&fontSize=45&animation=twinkling)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,50:164e63,100:0f766e&fontColor=ffffff&text=Nikunj%20Miglani&fontAlignY=38&fontSize=48&animation=fadeIn)
 
-<h3 align="center">Cybersecurity • Full-Stack Development • Applied AI</h3>
+<h3 align="center">Software Engineer | Cybersecurity | AI/ML & MLOps</h3>
 
 <p align="center">
-  Final-year CS (Cybersecurity) undergrad in Delhi.<br/>
-  I build detection labs, security tools and full-stack apps.
+  Building intelligent systems, secure applications, and practical engineering solutions.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/nikunjmiglani"><img src="https://img.shields.io/badge/LinkedIn-Connect-1b998b?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:niikkunjmiglani@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-1e1e2e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Nikunjmiglani">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/nikunjmiglani">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:niikkunjmiglani@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Computer Science engineering student specializing in Cybersecurity, interested in building systems that solve real-world problems.
+
+- Building end-to-end ML pipelines and deploying data-driven solutions.
+- Developing full-stack applications and backend systems.
+- Exploring defensive security, vulnerability assessment, and SOC operations.
+- Working with data analytics, databases, and intelligent automation.
+- Interested in the intersection of AI, software engineering, and cybersecurity.
+
+**My approach:** Understand the problem, engineer the solution, measure the results.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,sql"/>
+</p>
+
+**Development & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,fastapi,mongodb,postgres,tailwind,redux"/>
+</p>
+
+**AI/ML, Data & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,docker,git,linux,bash"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
+</p>
+
+**Cybersecurity**
+
+<p>
+  <img src="https://img.shields.io/badge/Wazuh-1674B8?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-EF4444?style=flat-square&logoColor=white"/>
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Tech |
-|---------|--------------|------|
-| 🛡️ **[Home SOC Lab](https://github.com/Nikunjmiglani/home-soc-lab)** | Custom detections for SSH brute force and sudo privilege escalation, mapped to MITRE ATT&CK, with threat-intel enrichment | Wazuh, Python |
-| 🔍 **VulneraScan** | Eight-stage vulnerability scanning pipeline with CVE mapping, AI summaries and reporting | Python, Flask, Nmap, Groq |
-| 🧪 **[Quizzkr](https://quizzkr.vercel.app)** ([code](https://github.com/Nikunjmiglani/quizz)) | Secure quiz platform with behavioral anti-cheat | Next.js, PostgreSQL, Prisma, NextAuth |
-| 💳 **AI Risk Manager** | Explainable payment fraud detection with fraud-ring analysis (Razorpay Buildathon) | FastAPI, RandomForest, NetworkX, Next.js |
-| 🌿 **AyuTrace** | Blockchain traceability with verifiable product history | Next.js, Tailwind, Solidity, Ethers.js |
+### 01. FraudGuard — End-to-End Fraud Detection MLOps
 
-👉 [All repositories](https://github.com/Nikunjmiglani?tab=repositories)
+An end-to-end credit card fraud detection pipeline focused on imbalanced classification, high-recall fraud detection, model evaluation, and experiment tracking.
+
+- Chronological dataset splitting to reduce temporal leakage.
+- Logistic Regression, Random Forest, and XGBoost comparisons.
+- Threshold optimization for fraud detection.
+- MLflow experiment tracking and model registry.
+- Feature drift monitoring and model diagnostics.
+
+**Tech:** Python · Scikit-learn · XGBoost · MLflow · Pandas
+
+### 02. FinSight — Business Intelligence & Analytics
+
+An interactive business intelligence project transforming raw transactional data into actionable business insights.
+
+- SQL-based data exploration and analysis.
+- Data cleaning and analytical querying.
+- Interactive Power BI dashboards.
+- Business performance and sales analytics.
+
+**Tech:** PostgreSQL · SQL · Power BI · DAX
+
+### 03. Home SOC Lab — Security Monitoring & Detection
+
+A hands-on security operations environment focused on endpoint monitoring, threat detection, and security event investigation.
+
+- Wazuh-based SIEM monitoring.
+- Custom detection rules and alert analysis.
+- MITRE ATT&CK mapping.
+- Python-based threat intelligence enrichment.
+
+**Tech:** Wazuh · Linux · Python · SIEM · MITRE ATT&CK
+
+### 04. Advanced Vulnerability Scanner
+
+A web-based vulnerability assessment platform designed to automate security reconnaissance and vulnerability intelligence gathering.
+
+- Automated network and service scanning.
+- CVE intelligence and vulnerability identification.
+- DNS and subdomain reconnaissance.
+- API-driven architecture and reporting.
+
+**Tech:** Python · FastAPI · MongoDB · Redis · Next.js
 
 ---
 
-## 🧠 Toolbox
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css,bash,linux,git&perline=10" alt="Languages and systems"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,redux,nodejs,express,fastapi,mongodb,postgres,prisma&perline=10" alt="Web and data"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nikunjmiglani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikunjmiglani&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
-
-**Security:** Wazuh (SIEM) · MITRE ATT&CK · Nmap · alert triage · incident reporting · OSINT
-
----
-
-## 📌 Current Focus
-- Detection engineering and SOC workflows in my home lab
-- Levelling up offensive security and red-team tooling
-- Shipping production apps with solid architecture
-
----
-
-## 📈 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nikunjmiglani&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikunjmiglani&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160" alt="Top languages"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Nikunjmiglani&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&cache_seconds=86400" height="160" alt="GitHub streak"/>
-</div>
-
----
 
 <p align="center">
-  <i>Execution > ideas. Consistency > motivation.</i><br/>
-  Building skills that compound.
+  <img width="75%" src="https://streak-stats.demolab.com?user=Nikunjmiglani&theme=tokyonight&hide_border=true"/>
 </p>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:1b998b,100:1e1e2e&section=footer)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikunjmiglani&theme=tokyo-night&hide_border=true"/>
+</p>
+
+---
+
+## 🎯 Currently Exploring
+
+- Advanced ML engineering and production-oriented MLOps.
+- Data analytics, SQL, and business intelligence.
+- SOC operations, detection engineering, and network security.
+- Scalable backend architecture and system design.
+- Practical applications of AI in software engineering.
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/Nikunjmiglani">
+    <img src="https://skillicons.dev/icons?i=github" width="42"/>
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/nikunjmiglani">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42"/>
+  </a>
+  &nbsp;
+  <a href="mailto:niikkunjmiglani@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="42"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Build. Break. Analyze. Improve. Repeat.</i>
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0f766e,100:111827&section=footer)
